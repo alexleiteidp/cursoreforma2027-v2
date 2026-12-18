@@ -7,4 +7,4 @@ Minicurso em 14 módulos para administradores de escritórios de advocacia do Si
 - Curso: `index.html`. A capa é aberta e o restante do conteúdo pede senha.
 - Painel de cenários: `dashboard.html`.
 
-Os escritórios e os clientes usados nos exemplos são fictícios. Legislação e atos vigentes em 16/11/2026; textos da LC 214/2025 e do Decreto 12.955/2026 conferidos em 24/11/2026.
+Os escritórios e os clientes usados nos exemplos são fictícios. Legislação e atos vigentes em 16/11/2026; textos da LC 214/2025 e do Decreto 12.955/2026 conferidos em 24/11/2026. Alíquota de referência da CBS de 2027 (10,5%) e redutor do setor público (39,7%): Resolução do Senado nº 61/2026, DOU de 11/12/2026.
